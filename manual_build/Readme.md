@@ -41,7 +41,7 @@ It is also recommended to install Docker Compose as it can simplify the process 
   **Put `confirm` only if you have read the legal notice.**
 * `QBT_VERSION` \
   The version of qBittorrent-nox to use. \
-  It can be `devel` to build the latest development version or a [tagged version](https://hub.docker.com/r/qbittorrentofficial/qbittorrent-nox/tags): `4.4.5-1`.
+  It can be `devel` to build the latest development version or a [`version-number tag`](https://hub.docker.com/r/qbittorrentofficial/qbittorrent-nox/tags): `4.4.5-1`.
 * `QBT_TORRENTING_PORT` \
   The port number for torrenting traffic. \
   Defaults to port `6881` if value is not set.

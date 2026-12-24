@@ -52,9 +52,12 @@ You can find the meanings of these variables in the following section. Make sure
   Confirm that you have read [qBittorrent's legal notice](https://github.com/qbittorrent/qBittorrent/blob/56667e717b82c79433ecb8a5ff6cc2d7b315d773/src/app/main.cpp#L320-L323). \
   **Put `confirm` only if you have read the legal notice.**
 * `QBT_VERSION` \
-  The version of qBittorrent-nox to use. \
-  It can be the latest stable version: `latest`, a [tagged version](https://hub.docker.com/r/qbittorrentofficial/qbittorrent-nox/tags): `4.4.5-1` or the bleeding-edge weekly build: `alpha`. \
-  An `lt1` variation that uses libtorrent v1.2.x is also available. If you are a heavy seeder, you may want to choose this variation for [better seeding performance](https://github.com/arvidn/libtorrent/issues/9004#issuecomment-6239165752).
+  The version of qBittorrent-nox to use.
+  * For a stable release, use `latest` or a [`version-number tag`](https://hub.docker.com/r/qbittorrentofficial/qbittorrent-nox/tags), such as `4.4.5-1`. \
+  An `lt1` variation that uses libtorrent v1.2.x is also available.
+  * The `alpha` tag provides a bleeding-edge weekly build.
+  * All other tags are temporary, may change or disappear without notice. Use them at your own risk.
+  * ~~If you are a heavy seeder, you may want to choose this variation for [better seeding performance](https://github.com/arvidn/libtorrent/issues/9004#issuecomment-6239165752).~~ This should be fixed since [libtorrent v2.1.3](https://github.com/arvidn/libtorrent/releases/tag/v2.1.3).
 * `QBT_TORRENTING_PORT` \
   The port number for torrenting traffic. \
   Defaults to port `6881` if value is not set.
