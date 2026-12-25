@@ -63,7 +63,7 @@ jobs:
 
       - name: Set up QEMU
         uses: docker/setup-qemu-action@v4
-        if: matrix.targets.platform == 'linux/riscv64'
+        if: matrix.targets.platform == 'linux/arm/v6' || matrix.targets.platform == 'linux/riscv64'
         with:
           platforms: ${{ matrix.targets.platform }}
 
