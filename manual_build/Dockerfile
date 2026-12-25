@@ -86,7 +86,7 @@ RUN \
     -DCMAKE_CXX_STANDARD=20 \
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=ON \
-    -DBOOST_ROOT=/boost/lib/cmake \
+    -DBoost_ROOT=/boost \
     -Ddeprecated-functions=OFF \
     $LIBBT_CMAKE_FLAGS && \
   cmake --build build -j $(nproc) && \
@@ -111,7 +111,7 @@ RUN \
     -DCMAKE_BUILD_TYPE=RelWithDebInfo \
     -DCMAKE_INSTALL_PREFIX=/usr \
     -DCMAKE_INTERPROCEDURAL_OPTIMIZATION=ON \
-    -DBOOST_ROOT=/boost/lib/cmake \
+    -DBoost_ROOT=/boost \
     -DGUI=OFF && \
   cmake --build build -j $(nproc) && \
   cmake --install build
